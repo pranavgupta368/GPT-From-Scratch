@@ -1,0 +1,21 @@
+import torch
+
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+
+D_MODEL = 256
+N_LAYERS = 6
+N_HEADS = 8
+N_KV_HEADS = 2
+HEAD_DIM = D_MODEL // N_HEADS
+
+FFN_HIDDEN_DIM = 4 * D_MODEL
+
+MAX_SEQ_LEN = 256
+
+BATCH_SIZE = 64
+LEARNING_RATE = 3e-4
+MAX_STEPS = 5000
+EVAL_INTERVAL = 250
+EVAL_ITERS = 100
+
+DROPOUT = 0.1
